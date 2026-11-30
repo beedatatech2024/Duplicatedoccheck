@@ -1,0 +1,3 @@
+[functions.validate-id]
+verify_jwt = false
+entrypoint = "./functions/validate-id/index.ts"
